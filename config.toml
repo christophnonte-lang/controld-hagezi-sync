@@ -51,4 +51,5 @@ names = ["Main"]
 [profile_folders]
 Main = [
   "Referral Allow"
+  "META Tracker Allow"
 ]
