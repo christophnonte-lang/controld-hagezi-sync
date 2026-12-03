@@ -49,7 +49,7 @@ names = ["Rules"]
 # =============================================================================
 
 [profile_folders]
-Main = [
-  "Referral Allow"
+Rules = [
+  "Referral Allow",
   "META Tracker Allow"
 ]
